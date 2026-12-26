@@ -5,6 +5,9 @@ revision; no packaged or SemVer-tagged releases are currently published.
 
 ## Unreleased
 
+- Privacy policy: cover Enterprise hosting. Section 3 now explains separately what applies if you host the server and if busnes.app llc hosts it for your organization, and the other sections follow that split. The short summary at the top is gone, and audit logs can go to the organization’s own logging platform.
+- Security summary: list Enterprise hosting among the services we run.
+- Write the company name as busnes.app llc on every page.
 - Privacy policy and security summary: KyIdentity no longer stores the IP address or browser of sessions and successful sign-ins (failed attempts keep a daily-rotating keyed hash), and KyPost's device approval page no longer shows the request's IP address.
 - Name the company as busnes.app LLC in the privacy policy, About page and footers; Busnes.app is no longer a d/b/a. The privacy policy now points Krotri users to the separate Krotri Privacy Policy.
 - Refresh the suite directory, product pages and installation guidance against default-branch source reviewed on 2026-11-17: Calendar tasks/bookings/resources, Drive Android and search, cross-app workflows, Identity replicas/HR, DNSSEC/IPv6 advertisements, and KyPulse certificate/email alerts.

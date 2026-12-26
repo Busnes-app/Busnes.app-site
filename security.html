@@ -55,7 +55,7 @@
         <div><dt>You run the server</dt><dd>Whoever controls the host, its data volume or the Docker socket controls the app. Most apps keep their encryption key on the same volume as their database, so a copy of that volume can be decrypted. The servers speak plain HTTP; HTTPS comes from the reverse proxy you put in front.</dd></div>
         <div><dt>The server ships the web app</dt><dd>Web clients, including the end-to-end encrypted ones, run JavaScript your server sends. A compromised server could send code that leaks what you type. End-to-end encryption protects stored data and backups, not a server that has been taken over.</dd></div>
         <div><dt>Backups the apps can't read</dt><dd>Each app seals its backup to a recovery key that only k of n custodians can open together. KyRecovery stores the sealed files plus a small unencrypted label (app, version, size, hash). Every Ky server app carries a test that fails if server code outside the offline restore command gains a way to decrypt.</dd></div>
-        <div><dt>What we run</dt><dd>Push relays for the published phone apps (Cloudflare Workers that pass a notification to Google or Apple) and this website. The <a href="privacy.html#relays">privacy policy</a> lists what the relays receive and keep.</dd></div>
+        <div><dt>What we run</dt><dd>Push relays for the published phone apps (Cloudflare Workers that pass a notification to Google or Apple), this website, and dedicated Enterprise deployments for organizations that ask us to host for them. The privacy policy lists <a href="privacy.html#relays">what the relays receive and keep</a> and <a href="privacy.html#hosted">what applies if we host it</a>.</dd></div>
         <div><dt>Found a problem?</dt><dd>Use "Report a vulnerability" on the repository's Security tab, or email <a href="mailto:hello@busnes.app?subject=Security">hello@busnes.app</a> with "Security" in the subject. <a href="#report">How reports are handled</a>.</dd></div>
       </dl>
     </div></section>
@@ -174,7 +174,7 @@
         <a href="https://bsky.app/profile/busnes.app">Bluesky</a>
         <a rel="me" href="https://mastodon.social/@busnesapp">Mastodon</a>
       </nav>
-      <small class="footer-copy">© 2026 busnes.app LLC</small>
+      <small class="footer-copy">© 2026 busnes.app llc</small>
     </div>
   </footer>
 </body>
