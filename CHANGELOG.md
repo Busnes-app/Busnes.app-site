@@ -5,6 +5,7 @@ revision; no packaged or SemVer-tagged releases are currently published.
 
 ## Unreleased
 
+- Custom work: add an Enterprise section. Enterprise is custom work from busnes.app llc, on a dedicated server that we host or you host.
 - Privacy policy: cover Enterprise hosting. Section 3 now explains separately what applies if you host the server and if busnes.app llc hosts it for your organization, and the other sections follow that split. The short summary at the top is gone, and audit logs can go to the organization’s own logging platform.
 - Security summary: list Enterprise hosting among the services we run.
 - Write the company name as busnes.app llc on every page.
